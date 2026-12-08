@@ -1,2 +1,2 @@
-lunar-python==1.4.8
+lunar-python==1.4.9
 Pillow>=10.4,<13
